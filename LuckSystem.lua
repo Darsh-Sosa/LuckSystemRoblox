@@ -1,4 +1,7 @@
 --[[
+	Connected Discord-Github
+	Dicord Username: devlapar.
+	Roblox Username: Devlapar
 	CHAT COMMANDS:
 	!roll
 	!luck 5
